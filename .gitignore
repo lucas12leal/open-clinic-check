@@ -1,0 +1,6 @@
+site/capturas/
+revisao/
+.DS_Store
+site/SPEC.md
+site/gerar_site.py
+site/*.png
